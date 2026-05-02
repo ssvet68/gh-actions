@@ -1,0 +1,17 @@
+name: 01-building-blocks
+on:
+  push
+jobs:
+    echo-hello:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Say hello
+              run: echo "Hello World!"
+    echo-hello-again:
+        runs-on: ubuntu-latest
+        steps:
+            - name: failing step
+              run: |
+                echo "This step will fail"
+                exit 1
+    
